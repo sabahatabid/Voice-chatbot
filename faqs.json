@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is your name?",
+    "answer": "I am your friendly Voice FAQ Bot."
+  },
+  {
+    "question": "What is Python?",
+    "answer": "Python is a popular programming language known for being simple and powerful."
+  },
+  {
+    "question": "What is Flask?",
+    "answer": "Flask is a lightweight web framework for Python."
+  },
+  {
+    "question": "Tell me a fun fact",
+    "answer": "Did you know the first computer bug was an actual insect found in 1947?"
+  },
+  {
+    "question": "Can you tell me a joke?",
+    "answer": "Why do programmers prefer dark mode? Because light attracts bugs!"
+  }
+]
